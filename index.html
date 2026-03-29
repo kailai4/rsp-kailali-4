@@ -1,0 +1,109 @@
+rsp-kailali4/
+│
+├── index.html          # Home page
+├── about.html          # About MP & Kailali-4
+├── news.html           # News & Updates
+├── development.html    # Development Works Dashboard
+├── gallery.html        # Photos & Videos
+├── complaint.html      # Janata Ko Gunaaso
+├── volunteer.html      # Youth / Volunteer Join
+├── contact.html        # Contact & Map
+│
+├── css/
+│    └── style.css      # Website styling
+│
+├── js/
+│    └── main.js        # Interactivity (form validation, etc)
+│
+└── assets/
+     ├── images/        # MP, projects, events photos
+     └── videos/        # Event videos
+
+     <!DOCTYPE html>
+<html lang="ne">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSP Kailali-4</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<h1>RSP Kailali-4</h1>
+<p>जनताको आवाज, हाम्रो प्रतिबद्धता</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="news.html">News</a>
+<a href="development.html">Development Works</a>
+<a href="gallery.html">Gallery</a>
+<a href="complaint.html">Janata Ko Gunaaso</a>
+<a href="volunteer.html">Volunteer</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+<img src="assets/images/mp.jpg" alt="Mananiya Khem Raj Koirala">
+<div class="hero-text">
+<h2>Welcome to RSP Kailali-4 Digital Platform</h2>
+<p>जनताको समस्या सुन्ने, विकास देखाउने, र युवा सँग जोड्ने डिजिटल प्लेटफर्म</p>
+<a href="complaint.html" class="btn">Report Your Issue</a>
+</div>
+</section>
+
+<section class="latest-updates">
+<h2>Latest Updates</h2>
+<div class="card">
+<h3>Geta Medical College Project Ongoing</h3>
+<p>Status: 70% Complete</p>
+</div>
+<div class="card">
+<h3>Road Construction in Kailali-4</h3>
+<p>Status: 45% Complete</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 RSP Kailali-4 | All Rights Reserved</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+
+body {font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5;}
+header {background:#0a3d62; color:white; text-align:center; padding:20px;}
+nav {background:#1e3799; text-align:center; padding:10px;}
+nav a {color:white; margin:10px; text-decoration:none; font-weight:bold;}
+.hero {display:flex; flex-direction:column; align-items:center; padding:20px;}
+.hero img {max-width:300px; border-radius:10px;}
+.hero-text {text-align:center; margin-top:15px;}
+.btn {background:#27ae60; color:white; padding:10px 20px; border:none; border-radius:5px; text-decoration:none;}
+section {padding:20px;}
+.card {background:white; padding:15px; margin:15px 0; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+footer {background:#0a3d62; color:white; text-align:center; padding:15px;}
+
+document.addEventListener('DOMContentLoaded', function() {
+  const form = document.querySelector('form');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Your complaint has been submitted successfully!');
+      form.reset();
+    });
+  }
+});
+<section>
+<h2>जनताको समस्या रिपोर्ट गर्नुहोस्</h2>
+<form>
+<input type="text" placeholder="तपाईंको नाम" required><br><br>
+<input type="text" placeholder="फोन / ठेगाना" required><br><br>
+<textarea placeholder="समस्या लेख्नुहोस्" required></textarea><br><br>
+<input type="file"><br><br>
+<button type="submit">Submit</button>
+</form>
+</section>
+
